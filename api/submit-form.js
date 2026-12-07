@@ -186,7 +186,7 @@ module.exports = async function handler(req, res) {
     ) {
       return res.status(400).json({
         success: false,
-        message: "Invalid rider count"
+        message: "Invalid delivery boy count"
       });
     }
   }
